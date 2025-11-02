@@ -25,11 +25,13 @@ GEM
     directory_watcher (1.4.0)
     fast-stemmer (1.0.0)
     fssm (0.2.7)
-    kramdown (0.13.3)
+    kramdown (2.3.1)
+      rexml
     liquid (2.2.2)
     maruku (0.6.0)
       syntax (>= 1.0.0)
     posix-spawn (0.3.6)
+    rexml (3.4.4)
     sass (3.1.1)
     syntax (1.0.0)
 
